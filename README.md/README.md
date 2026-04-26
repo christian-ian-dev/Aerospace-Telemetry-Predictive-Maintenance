@@ -2,7 +2,7 @@
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![License](https://img.shields.io/badge/License-Apache_2.0-blue.svg?style=for-the-badge)
-**Detecting Turbofan Engine Degradation using PyTorch Autoencoders**
+
 
 ## Project Overview
 In aerospace engineering, predicting hardware failure before it occurs is critical for mission success and safety. This project utilizes the NASA CMAPSS (Commercial Modular Aero-Propulsion System Simulation) dataset to build an early-warning anomaly detection system. By deploying an Unsupervised Deep Autoencoder, the model learns the thermodynamic baseline of a healthy engine and flags mechanical degradation days before catastrophic failure.
