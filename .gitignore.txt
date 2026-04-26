@@ -1,0 +1,14 @@
+# Mac OS
+.DS_Store
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+
+# Python Cache
+__pycache__/
+*.pyc
+
+# Downloaded Data Folders (The code downloads these automatically)
+CMAPSS_Data/
+temp_folder/
+nasa_cmapss.zip
