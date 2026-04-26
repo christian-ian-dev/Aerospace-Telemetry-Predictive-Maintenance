@@ -15,12 +15,14 @@ In aerospace engineering, predicting hardware failure before it occurs is critic
 ### 1. The Footprint of Engine Failure
 By isolating specific thermodynamic sensors (e.g., Static Pressure at HPC Outlet), we can mathematically visualize the engine tearing itself apart as it approaches its Remaining Useful Life (RUL) limit.
 
-![Degradation Signature](images/Engine_1_Degradation.png)
+<img width="1188" height="590" alt="Engine_1_Degradation" src="https://github.com/user-attachments/assets/854cfb49-b93a-4540-bd63-1aaabc61e6db" />
+
 
 ### 2. Predictive Maintenance Dashboard
 The Autoencoder was trained exclusively on the first 30 cycles of healthy flight data. When fed the full lifecycle of a degrading engine, the AI's "Reconstruction Error" spikes heavily, piercing the safety threshold **60 operational cycles before physical failure**.
 
-![Anomaly Dashboard](images/Anomaly_Detection_Dashboard.png)
+<img width="1188" height="590" alt="Anomaly_Detection_Dashboard" src="https://github.com/user-attachments/assets/9f012209-7e94-444d-ab5c-4689413ae2d8" />
+
 
 ## How to Run Locally
 
